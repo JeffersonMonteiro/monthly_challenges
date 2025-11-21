@@ -1,0 +1,9 @@
+{
+    "python.autoComplete.extraPaths": [],
+    "python.analysis.aiCodeActions": {
+        "implementAbstractClasses": true,
+        "generateSymbol": true,
+        "convertFormatString": true
+    },
+    "python.languageServer": "Pylance"
+}
